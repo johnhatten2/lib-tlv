@@ -1,0 +1,4 @@
+tests:
+  lib.tlv:
+    integration_platforms:
+      - native_sim

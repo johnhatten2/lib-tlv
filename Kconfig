@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config LIB_TLV
+	bool "TLV library"
+	help
+	  Enable the shared TLV encode/decode helper library.

@@ -1,0 +1,7 @@
+
+name: lib-tlv
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .
